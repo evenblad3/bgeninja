@@ -10,4 +10,4 @@ order: 4
 Tutorials for [UPBGE](https://upbge.org/) and [Range Engine](https://rangeengine.tech/) with project files.
 
 ## Contributing
-If you're interesting in contributing for the betterment of this site, please consider reading [CONTRIBUTING](/CONTRIBUTING.md).
+If you're interesting in contributing for the betterment of this site, please consider reading [CONTRIBUTING](https://github.com/evenblad3/bgeninja/blob/main/CONTRIBUTING.md).

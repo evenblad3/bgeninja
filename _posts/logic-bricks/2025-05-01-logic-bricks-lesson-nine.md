@@ -121,7 +121,7 @@ Sets the visibility of the mouse cursor. When the button is highlighted, the cur
 
 ##### Look
 
-Makes the object look around accordingly when you move the mouse cursor. Well explained [here](8.html#from_l9).
+Makes the object look around accordingly when you move the mouse cursor.
 
 ### Vibration Actuator
 

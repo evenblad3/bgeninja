@@ -34,7 +34,7 @@ Run the engine and in the console you'll be having results like so.
 ![List of objects printed in the console, from Range Engine 1.5a default setup](https://i.postimg.cc/v8gJdvQt/list-of-objects.jpg)
 *List of objects printed in the console*
 
-Now to see what our object's type is, we'll use python's [f-strings](http://bc.vc/bo5x6fQ) which makes string formatting easier unlike C like syntaxes with `%s`, `%u`, `%c`, etc.
+Now to see what our object's type is, we'll use python's f-strings which makes string formatting easier unlike C like syntaxes with `%s`, `%u`, `%c`, etc.
 On 10th line we do like `print(f"{obj}: {type(obj)}")` replacing `print(obj)`. Now your console must be looking like this.
 
 ![List of objects printed with the object type in the console, from Range Engine 1.5a default setup](https://i.postimg.cc/y6jZs0vW/list-of-objects-with-type.jpg)
