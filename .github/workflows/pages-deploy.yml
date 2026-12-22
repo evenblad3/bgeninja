@@ -33,7 +33,7 @@ jobs:
           fetch-depth: 0
           # submodules: true
           # If using the 'assets' git submodule from Chirpy Starter, uncomment above
-          # (See: https://github.com/cotes2020/chirpy-starter/tree/main/assets)
+          # (See: https://github.com/cotes2020/chirpy-starter/tree/main/assets) [0.1.1]
 
       - name: Setup Pages
         id: pages
@@ -44,6 +44,14 @@ jobs:
         with:
           ruby-version: 3.4
           bundler-cache: true
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: lts/*
+
+      - name: Build frontend assets
+        run: npm install && npm run build
 
       - name: Build site
         run: bundle exec jekyll b -d "_site${{ steps.pages.outputs.base_path }}"
